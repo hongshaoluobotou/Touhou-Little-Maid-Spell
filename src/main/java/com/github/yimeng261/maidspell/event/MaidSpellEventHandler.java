@@ -76,7 +76,7 @@ public class MaidSpellEventHandler {
 
             if (BaubleStateManager.hasBauble(maid, MaidSpellItems.ANCHOR_CORE)) {
                 ChunkLoadingManager.getCurrentServer().execute(()->{
-                    ChunkLoadingManager.enableChunkLoading(maid);
+//                    ChunkLoadingManager.enableChunkLoading(maid);
                 });
             }
 
@@ -300,7 +300,7 @@ public class MaidSpellEventHandler {
                         Entity newMaid = Objects.requireNonNull(server.getLevel(event.getDimension()))
                             .getEntity(maidId);
                         if (newMaid instanceof EntityMaid newMaidEntity) {
-                            ChunkLoadingManager.enableChunkLoading(newMaidEntity);
+//                            ChunkLoadingManager.enableChunkLoading(newMaidEntity);
                             Global.LOGGER.debug("女仆 {} 跨维度传送完成，启用新维度区块加载", maidId);
                         }
 
@@ -323,7 +323,7 @@ public class MaidSpellEventHandler {
         if (!maid.level().isClientSide()) {
             if(maid.tickCount%2==0){
                 if(BaubleStateManager.hasBauble(maid, MaidSpellItems.ANCHOR_CORE)) {
-                    ChunkLoadingManager.enableChunkLoading(maid);
+//                    ChunkLoadingManager.enableChunkLoading(maid);
                 }
             }
 

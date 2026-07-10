@@ -14,7 +14,7 @@ public class AnchorCoreBauble implements IMaidBauble {
     @Override
     public void onPutOn(EntityMaid maid, ItemStack baubleItem) {
         // 启用区块强加载
-        ChunkLoadingManager.enableChunkLoading(maid);
+//        ChunkLoadingManager.enableChunkLoading(maid);
     }
 
 }
